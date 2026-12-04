@@ -8,28 +8,35 @@
 \usepackage[dvipsnames]{xcolor}
 \usepackage{mathrsfs}
 
+% Soluciones
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath}
+\usepackage[most]{tcolorbox}
+
 \usepackage[most]{tcolorbox}
 
 \newtcolorbox{solucion}{
-    enhanced,
-    colback=green!3!white,
-    colframe=green!50!black,
-    coltitle=white,
-    title=Solución,
-    fonttitle=\bfseries,
-    attach boxed title to top left={
-        xshift=5mm,
-        yshift=-2mm
-    },
-    boxed title style={
-        colback=green!50!black,
-        colframe=green!50!black,
-        rounded corners
-    },
-    rounded corners,
-    boxrule=0.8pt,
-    top=8mm
+  enhanced,
+  breakable,                          % permite saltos de página
+  colback=green!8!white,              % fondo verde claro
+  colframe=green!45!black,            % borde verde oscuro
+  boxrule=0.8pt,
+  arc=2mm,
+  left=8pt, right=8pt, top=10pt, bottom=8pt,
+  before skip=16pt, after skip=12pt,
+  title=Solución,
+  coltitle=white,
+  fonttitle=\bfseries,
+  attach boxed title to top left={xshift=6mm, yshift=-3mm},
+  boxed title style={
+    colback=green!35!black,           % cuadrito más oscuro
+    colframe=green!35!black,
+    sharp corners,
+    boxrule=0pt
+  }
 }
+
 
 % For figures and stuff
 \usepackage{graphicx, wrapfig, subcaption, setspace, booktabs}
@@ -110,11 +117,11 @@ Los conjuntos, tanto en las matemáticas como en la física, son muy importantes
 C=\{ \text{ (forma del elemento) }| \text{ (que cumple con cierta regla) }\}
 \]
 
-Usamos la notación $\in$ que indica \colorbox{Green}{pertenencia} es decir, un elemento $a\in C$ nos dice que $a$ es parte del conjunto $C$. También podemos negar esta operación con hacer $\notin$. 
+Usamos la notación $\in$ que indica \colorbox{green!20!white}{pertenencia} es decir, un elemento $a\in C$ nos dice que $a$ es parte del conjunto $C$. También podemos negar esta operación con hacer $\notin$. 
 
-¿Qué pasa cuando nuestro conjunto no tiene elementos? En este caso decimos que el conjunto es \colorbox{Green}{vacío} $\varnothing$. Este conjunto está dentro de todos los conjuntos $\forall C$ $\varnothing \in C$.
+¿Qué pasa cuando nuestro conjunto no tiene elementos? En este caso decimos que el conjunto es \colorbox{green!20!white}{vacío} $\varnothing$. Este conjunto está dentro de todos los conjuntos $\forall C$ $\varnothing \in C$.
 
-Usando el mismo razonamiento de antes decimos que existe un conjunto que contiene a todos los demás, a este conjunto lo llamamos conjunto \colorbox{Green}{universo/universal} y lo denotamos con $U$.
+Usando el mismo razonamiento de antes decimos que existe un conjunto que contiene a todos los demás, a este conjunto lo llamamos conjunto \colorbox{green!20!white}{universo/universal} y lo denotamos con $U$.
 
 Con estas herramientas podemos definir el complemento de un conjunto $A^c$ como el conjunto de elementos que no estén dentro de nuestro conjunto $A$, es decir
 
@@ -122,7 +129,7 @@ Con estas herramientas podemos definir el complemento de un conjunto $A^c$ como 
 A^c=\{x\text{ }| \text{ }x\notin A\}
 \]
 
-Sabemos que un conjunto contiene elementos, si es finito, podemos contarlos, entonces definimos la \colorbox{Green}{cardinalidad} de un conjunto como $|A|=n$ donde $n$ es un número cualquiera, esta cantidad indica el número de elementos dentro de un conjunto.
+Sabemos que un conjunto contiene elementos, si es finito, podemos contarlos, entonces definimos la \colorbox{green!20!white}{cardinalidad} de un conjunto como $|A|=n$ donde $n$ es un número cualquiera, esta cantidad indica el número de elementos dentro de un conjunto.
 
 Existen conjuntos de elementos muy importantes en la física y en las matemáticas, son los siguientes
 
@@ -137,7 +144,7 @@ Cualquier conjunto finito con cardinalidad igual a $n$ tiene $2^n$ subconjuntos.
 
 \subsection{Conjunto Potencia}
 
-El \colorbox{Green}{conjunto potencia} de un conjunto $A$ se define como todos el conjunto de todos los subconjuntos de $A$ y se denota con $\mathscr{P}(A)$.
+El \colorbox{green!20!white}{conjunto potencia} de un conjunto $A$ se define como todos el conjunto de todos los subconjuntos de $A$ y se denota con $\mathscr{P}(A)$.
 
 Como es de esperarse, este conjunto tiene cardinalidad
 
@@ -147,9 +154,9 @@ Como es de esperarse, este conjunto tiene cardinalidad
 
 \subsection{Producto cartesiano}
 
-Comenzamos introduciendo la idea de una \colorbox{Green}{pareja ordenada} $(a,b)$ la cual es un par de elementos separados por una coma, se diferencia de un conjunto porque sus elementos hacen que se distinga según el orden en el que están escritos, es decir $(a,b)$ es diferente a $(b,a)$. 
+Comenzamos introduciendo la idea de una \colorbox{green!20!white}{pareja ordenada} $(a,b)$ la cual es un par de elementos separados por una coma, se diferencia de un conjunto porque sus elementos hacen que se distinga según el orden en el que están escritos, es decir $(a,b)$ es diferente a $(b,a)$. 
 
-Una vez aclarado esto, podemos definir el \colorbox{Green}{producto cartesiano} entre dos conjuntos como 
+Una vez aclarado esto, podemos definir el \colorbox{green!20!white}{producto cartesiano} entre dos conjuntos como 
 \[
 A\times B=\{ (a,b):a\in A, b\in B \}
 \]
@@ -171,7 +178,7 @@ Decimos que $B$ es subconjunto de $A$ si cada elemento de $B$ es un elemento de 
     \item \textbf{Intersección}: Definimos a la intersección de dos conjuntos con el operador $\cap$. Lo que hacemos es que solamente tomamos a los elementos en común entre ambos conjuntos.
 \end{itemize}
 
-Ambas operaciones cumplen con estas dos identidades importantes conocidad como \colorbox{Green}{leyes distributivas}.
+Ambas operaciones cumplen con estas dos identidades importantes conocidad como \colorbox{green!20!white}{leyes distributivas}.
 
 Sean $A$, $B$ y $C$ conjuntos, entonces
 
@@ -186,7 +193,7 @@ Dos conjuntos $A$ y $B$ son iguales si $A\subseteq B$ y $B \subseteq A$
 
 Después de definir todo esto, surgen muchísimas propiedades al operar dos o más conjuntos, la lista de las más importantes es la siguiente.
 
-Sean $A$, $B$ y $C$ conjuntos. Sus propiedades de \colorbox{Green}{unión} son
+Sean $A$, $B$ y $C$ conjuntos. Sus propiedades de \colorbox{green!20!white}{unión} son
 
 \begin{enumerate}
     \item $A \subseteq A \cup B$; $B \subseteq A \cup B$.
@@ -200,7 +207,7 @@ Sean $A$, $B$ y $C$ conjuntos. Sus propiedades de \colorbox{Green}{unión} son
     \item $A \cup B = B$ si y solo si $A \subseteq B$.
 \end{enumerate}
 
-Y sus propiedades con \colorbox{Green}{intersección} son
+Y sus propiedades con \colorbox{green!20!white}{intersección} son
 
 \begin{enumerate}
     \item $A \cap B \subseteq A$; $A \cap B \subseteq B$.
@@ -226,7 +233,7 @@ También existen propiedades adicionales. Sean $A$, $B$ y $C$ conjuntos.
     \item Si $C \subseteq A$ y $C \subseteq B$, entonces $C \subseteq A \cap B$.
 \end{enumerate}
 
-Así como en el álgebra de números, en el álgebra de conjuntos podemos restar conjuntos, aunque no en el sentido clásico, por eso le llamamos \colorbox{Green}{diferencia} y la definimos como
+Así como en el álgebra de números, en el álgebra de conjuntos podemos restar conjuntos, aunque no en el sentido clásico, por eso le llamamos \colorbox{green!20!white}{diferencia} y la definimos como
 
 \[
 A-B=\{x\text{ }| \text{ } x \in A \text{ y } x \notin B\}
@@ -244,7 +251,7 @@ Tiene cuatro propiedades importantes. Sean $A$ y $B$ conjuntos, entonces
     \item $A - B = A$ si y solo si $A \cap B = \varnothing$.
 \end{enumerate}
 
-Con lo que llevamos podemos definir dos propiedades muy importantes de toda el álgebra de conjuntos, las famosas \colorbox{Green}{Leyes de Morgan}. Sean $A$, $B$ y $C$ conjuntos, entonces
+Con lo que llevamos podemos definir dos propiedades muy importantes de toda el álgebra de conjuntos, las \colorbox{green!20!white}{Leyes de Morgan}. Sean $A$, $B$ y $C$ conjuntos, entonces
 
 \begin{enumerate}
     \item $A - (B \cup C) = (A - B) \cap (A - C)$.
@@ -252,352 +259,169 @@ Con lo que llevamos podemos definir dos propiedades muy importantes de toda el �
     \item $A - (B \cap C) = (A - B) \cup (A - C)$.
 \end{enumerate}
 
-\section{Sistemas de Números}
 
-\subsection{Números Naturales $\mathbb{N}$}
 
-Comenzamos con describir a un \colorbox{Green}{sistema de Peano}, como un conjunto $P$ con un elemento $1$ y una operación $S$, tal que se satisface lo siguiente
+\section{Sistemas numéricos}
+
+Cuando uno piensa en matemáticas, generalmente piensa en números, los damos por hecho al usarlos con tanta tranquilidad; pero muy pocas veces nos ponemos a pensar como es que se construyen.
+
+Al igual que todo en las matemáticas, partimos de definiciones muy específicas, de las que comenzamos a crear proposisiones que llegamos a demostrar, los números no se alejan mucho de este hecho. Para motivos de estas notas, no nos adentraremos mucho en su construcción, queremos enfocarnos en las propiedades que cumplen cada uno de las estructuras numéricas conocidas.
+
+\subsection{Números naturales}
+
+Son los números que usamos para describir cosas que existen físicamente, es decir, lo que usamos para contar, partimos del uno y vamos de uno en uno hasta donde queramos. Estos números se pueden sumar y multiplicar, a lo que me refiero es que si realizamos cualquiera de estas dos operaciones sobre ellos, podemos formar cualquier otro número natural.
+
+Comenzamos diciendo que los números naturales siguen una serie de axiomas conocidos como los \colorbox{green!20!white}{axiomas de Peano}.
 
 \begin{itemize}
-    \item $1$ no es sucesor $S(x)$ de cualquier otro objeto $x\in P$. En lenguaje matemático $\forall x \in P$ $S(x)\neq1$. Esto quiere decir que $1$ es el primer elemento de nuestro conjunto ordenado $P$.
-    \item Cada elemento $x$ de $P$ tiene sucesores $S(x)$ diferentes, es decir
+    \item El $1$ es un elemento de $\mathbb N$.
+    \item Cada elemento de $\mathbb N$ tiene un sucesor, que a su vez, es elemento de $\mathbb N$.
+    \item Si dos elementos de $\mathbb N$ tienen el mismo sucesor, entonces son el mismo.
+    \item El $1$ no es sucesor de ningún número.
+    \item \colorbox{green!20!white}{Principio de inducción}: Sea $K$ un subconjunto de $\mathbb N$, tal que $1$ es elemento de $K$ y para cada elemento $k$ de $K$, $k+1$ también esta en $K$, entonces decimos que $K=\mathbb N$.
+\end{itemize}
+
+Estos axiomas están adecuados a estas notas, pues en realidad nunca se menciona al número uno, solo se menciona un primer elemento. Con estos axiomas ya podemos definir las operaciones de suma y multiplicación.
+
+Para profundizar, decimos que ambas tienen las siguientes propiedades.
+
+\begin{itemize}
+  \item $a+b = b+a$ \quad (conmutatividad de la suma)
+  \item $a \cdot b = b \cdot a$ \quad (conmutatividad del producto)
+  \item $(a+b)+c = a+(b+c)$ \quad (asociatividad de la suma)
+  \item $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ \quad (asociatividad del producto)
+  \item Si $a+c = b+c$ entonces $a = b$ \quad (cancelación de la suma)
+  \item Si $a \cdot c = b \cdot c$ entonces $a = b$ \quad (cancelación del producto)
+  \item $a \cdot (b+c) = a \cdot b + a \cdot c$ \quad (distributividad del producto)
+\end{itemize}
+
+Lo que sigue es identificar a los elementos de $\mathbb N$ según su "valor" o "tamaño", es decir, los vamos a ordenar.
+
+Decimos que un número $n$ es menor a uno $m$ si existe otro número $p$ en los naturales tal que $n+p=m$. Denotamos esto con $<$ (menor que) y $>$ (mayor que).
+
+Con esto viene una propiedad importante de los números naturales, la \colorbox{green!20!white}{tricotomía}. Sean dos números $n,m\in \mathbb N$
+
+\[
+n=m \text{  } \text{  } \text{ o } \text{  }\text{  } n<m \text{  } \text{  } \text{ o } \text{  } \text{  } n>m
+\]
+
+\subsection{Inducción Matemática}
+
+Cuando se nos presenta un problema donde debemos demostrar algún tipo de propiedad para $n$ números, uno pensaría que es muy difícil (si no es que imposible) llegar a demostrarla para cada caso posible. En estos casos usamos un método llamado inducción matemática. 
+
+Comenzamos con un enunciado donde debemos demostrar una proposición $P(n)$ donde $n\in \mathbb N$. A esto le llamamos \colorbox{green!20!white}{hipótesis de inducción} (HI).
+
+Entonces, primero demostramos el caso más sencillo, donde $n=1$ o $P(1)$. A esto le llamamos \colorbox{green!20!white}{base inductiva} (BI).
+
+Una vez que tenemos nuestra BI, proponemos un conjunto de números $K\subset \mathbb N$, y suponemos que $P(k+1)$ se cumple, a esto lo llamamos \colorbox{green!20!white}{paso inductivo} (PI). Si es el caso, hemos demostrado que nuestra propiedad vale para un subconjunto de los naturales que, en realidad son mismos naturales solo que disfrazados con otro índice.
+
+\subsubsection{Ejemplos}
+
+Supongamos que $a_{i+1}-a_i=r$ para toda $i$. Demuéstrese que 
+
+\[
+a_1+\dotso +a_n=\frac{(a_1+a_n)n}{2}
+\]
+
+\begin{solucion}
+    Comenzamos probando el PI, en $n=1$
+
     \[
-    \forall x,y \in P \text{ si } x\neq y \text{ entonces } S(x)\neq S(y)
+    a_1=\frac{(a_1+a_1)1}{2}=\frac{2a_1}{2}=a_1
     \]
-    Aquí proponemos un orden entre todos los elementos de $P$.
-    \item \colorbox{Green}{Principio de inducción matemática}: Cada subconjunto de $P$ que contenga al $1$ y este cerrado bajo la operación de sucesión $S$ debe ser idéntico a $P$.
+
+    Ahora decimos que 
+
     \[
-    \forall B \subset P \text{ que cumpla con } \{ 1\in B \text{ y } B \subseteq P \text{ y } \forall x\in B \Longrightarrow S(x)\in B \}    \text{ entonces } B=P
-    \] 
-\end{itemize}
+    a_1+\dotso +a_k=\frac{(a_1+a_k)k}{2}
+    \]
 
-De aquí surgen varios teoremas, como el que cualquier elemento diferente de 1 es un sucesor y que cualquier número es diferente de su sucesor.
-
-Es importante saber que aunque tomemos a la suma como una operación básica, esta surge de un teorema mucho más fuerte, el \colorbox{Green}{Teorema de la iteración}. Por el momento nos quedamos con que la suma dentro de un sistema de Peano cumple con lo siguiente, para todo $x,y,z\in P$
-
-\begin{itemize}
-    \item $x + 1=S(x)$
-    \item $x+S(y)=S(x+y)$
-    \item $x+y=y+x$
-    \item $x+z=y+z \Longrightarrow x=y$
-    \item $x\neq x+y$
-\end{itemize}
-
-Ahora pasamos con la desigualdad, la cual tiene por propiedades a las siguientes, para todo $x,y,z\in P$
-
-\begin{itemize}
-    \item $x<y \Longrightarrow \exists z\in P$ tal que $x+z=y$
-    \item $x\leq x$
-    \item $x\leq y \land y\leq x \Longrightarrow x=y$
-    \item $x\leq y \land y\leq z \Longrightarrow x\leq z$
-    \item $x\leq y \lor y\leq x$
-    \item $x\leq y \Longrightarrow x+z\leq y+z$
-    \item $x<y \Longrightarrow x+z<y+z$
-    \item $x<S(x)$
-    \item $\text{Todo subconjunto no vacío de }\mathbb{N}\text{ tiene un elemento mínimo}$
+    se cumple $\forall k$. 
     
-\end{itemize}
+    Ahora si usamos un poco de manipulación algebráica, como necesitamos demostrar $k+1$ conviene sumar un término $a_{k+1}$, entonces
 
-Seguimos con la multiplicación, para todo$x,y,z \in P$
-
-\begin{itemize}
-    \item $x\cdot 1=x$
-    \item $x\cdot S(y)=x\cdot y+x$
-    \item $x\cdot y=y\cdot x$
-    \item $x\cdot(y+z)=x\cdot y+x\cdot z$
-    \item $(x\cdot y)\cdot z=x\cdot(y\cdot z)$
-    \item $x\cdot z=y\cdot z \Longrightarrow x=y$
-    \item $x\leq y \Longrightarrow x\cdot z\leq y\cdot z$
-\end{itemize}
-
-Ahora decimos que todos los elementos de $P$ son los \colorbox{Green}{números naturales} $\mathbb{N}$.
-
-\subsection{Número Enteros $\mathbb{Z}$}
-
-Probablemente nos estemos preguntando: ¿Dónde esta el cero? Pues, por motivos de construcción de los demás sistemas de números, no lo necesitabamos para definir a los naturales, pero si para continuar con los enteros.
-
-Ahora que tenemos a los naturales, definimos, para cualequiera cuatro número naturales $n,k,j,i$ 
-\[
-(n,j)\sim (k,i)
-\]
-significa que 
-\[
-n+i=k+j
-\]
-Un ejemplo de esto puede ser $(1,3)\sim(5,7)$ ya que $1+7=5+3=8$. Es importante reconocer que las parejas ordenadas $(n,j),(k,i)$, y por lo tanto la relación $\sim$ viven en $\mathbb{N}\times \mathbb{N}$
-
-Ahora, como $\sim$ es una relación de equivalencia, debe cumplir con 
-\begin{itemize}
-    \item Reflexividad: $(h,i)\sim(h,i)$
-    \item Simetría: $(h,i)\sim(j,k)\Longrightarrow (j,k)\sim(h,i)$
-    \item Transitividad: $[(h,i)\sim(j,k)$ y $(j,k)\sim(n,m)]\Longrightarrow (h,i)\sim(m,n)$
-\end{itemize}
-
-Ahora si definimos a los números enteros como $\mathbb{Z}=(\mathbb{N}\times \mathbb{N})/\sim$, es decir, decimos que un número entero es clase de equivalencia de los pares naturales $(n,i)$. En notación se ve algo como
-\[
-[(n,j)]=\{(k,j):(k,i)\in \mathbb{N}\times \mathbb{N} \text{ y } (n,j)\sim(k,i)\}
-\]
-
-Ya podemos definir a un número entero como al $2$ de la siguiente forma
-
-\[
-[(3,1)]=\{(3,1),(4,2),(5,3)\dotso \}
-\]
-
-y a un número negativo como el $-2$
-
-\[
-[(1,3)]=\{(1,3),(4,2),(5,3)\dotso \}
-\]
-
-Notemos que estas relaciones son diferencias, pues la resta de los números nos da el número que buscamos. También vemos que existen números especiales como el $0_\mathbb{Z}=[(1,1)]$ y el $1_\mathbb{Z}=[(2,1)]$
-
-Al igual que en los naturales, los enteros tienen una suma y una multiplicación
-\[
-[(a,b)]+[(c,d)]=[(a+c),(b+d)]
-\]
-\[
-[(a,b)]\cdot [(c,d)]=[(a\cdot c+b\cdot d,a\cdot d+b\cdot c)]
-\]
-
-Las propiedades de la suma en los enteros son
-
-\begin{itemize}
-    \item $a+_{\mathbb Z}b=b+_{\mathbb Z}a$
-    \item $(a+_{\mathbb Z}b)+_{\mathbb Z}c
-    =a+_{\mathbb Z}(b+_{\mathbb Z}c)$
-    \item $a+_{\mathbb Z}0_{\mathbb Z}=a$
-    \item $a+_{\mathbb Z}(-a)=0_{\mathbb Z}$
-\end{itemize}
-
-Y las de la multiplicación
-
-\begin{itemize}
-    \item $a\times_{\mathbb Z}b=b\times_{\mathbb Z}a$
-    \item $(a\times_{\mathbb Z}b)\times_{\mathbb Z}c
-    =a\times_{\mathbb Z}(b\times_{\mathbb Z}c)$
-    \item $a\times_{\mathbb Z}(b+_{\mathbb Z}c)
-    =(a\times_{\mathbb Z}b)+_{\mathbb Z}(a\times_{\mathbb Z}c)$
-    \item $a\times_{\mathbb Z}1_{\mathbb Z}=a$
-    \item $a\neq 0_{\mathbb Z},\ b\neq 0_{\mathbb Z}
-    \Longrightarrow a\times_{\mathbb Z}b\neq 0_{\mathbb Z}$
-\end{itemize}
-
-De estas propiedades surgen unas aún más útiles
-
-\begin{itemize}
-    \item El elemento neutro aditivo es único ($0$).
-    \item El inverso aditivo de cada elemento es único ($-x$).
-    \item $a+_{\mathbb Z}b=a+_{\mathbb Z}c
-    \Longrightarrow b=c$.
-    \item $a\times_{\mathbb Z}0_{\mathbb Z}=0_{\mathbb Z}$.
-    \item $(-a)\times_{\mathbb Z}b
-    =-(a\times_{\mathbb Z}b)$.
-    \item $a\times_{\mathbb Z}(-b)
-    =-(a\times_{\mathbb Z}b)$.
-    \item $(-a)\times_{\mathbb Z}(-b)
-    =a\times_{\mathbb Z}b$.
-\end{itemize}
-
-Algo que podemos hacer con los enteros que no es posible con los naturales es dividirlo en tres, consideramos a los enteros positivos, enteros negativos y al cero. Es decir, cualquier número entero puede caer dentro de estas tres categorías. Más aún, si tomamos a la suma y multiplicación que acabamos de definir anteriormente, nos damos cuenta que cada uno de estas divisiones de los números enteros tienen cerradura bajo estas operaciones, es decir, si sumamos dos positivos, nos dan otro positivo, si multiplicamos dos positivos también nos dan un positivo, y así para las otras dos.
-
-A partir de esto introducimos el término de \colorbox{Green}{tricotomía}. Para todo $a\in\mathbb Z$, se cumple solo una de las siguientes afirmaciones
-
-\begin{itemize}
-    \item El número es positivo $a\in \mathbb Z_+$
-    \item El número es negativo $-a\in \mathbb Z_-$
-    \item El número es el cero $a=0_\mathbb Z$
-\end{itemize}
-
-Lo que sigue es definir una relación de orden, para los números naturales seguiamos algo parecido al considerar a la sucesión $S(x)$ como una especie de ordenamiento de los números del que surgía el principio de inducción. Para los números naturales tenemos que 
-
-\[
-a <_\mathbb Z b \iff b-a\in \mathbb Z_+
-\]
-
-\[
-a \leq _\mathbb Z b\iff a <_\mathbb Z b \vee a=b
-\]
-
-Estas relaciones satisfacen
-
-\begin{itemize}
-    \item $a\leq_{\mathbb Z}a$
-    \item $a\leq_{\mathbb Z}b
-    \land b\leq_{\mathbb Z}a
-    \Longrightarrow a=b$
-    \item $a\leq_{\mathbb Z}b
-    \land b\leq_{\mathbb Z}c
-    \Longrightarrow a\leq_{\mathbb Z}c$
-    \item $a\leq_{\mathbb Z}b
-    \Longrightarrow
-    a+_{\mathbb Z}c\leq_{\mathbb Z}b+_{\mathbb Z}c$
-\end{itemize}
-
-Con esto ya podemos definir al valor absoluto de un número
-
-\[
-|a|_{\mathbb Z}=
-\begin{cases}
-a, & \text{si } 0_{\mathbb Z}\leq_{\mathbb Z}a,\\
--a, & \text{si } a<_{\mathbb Z}0_{\mathbb Z}.
-\end{cases}
-\]
-
-Que tiene por propiedades
-
-\begin{itemize}
-    \item $|a|_{\mathbb Z}\geq_{\mathbb Z}0_{\mathbb Z}$
-    \item $|a|_{\mathbb Z}=0_{\mathbb Z}
-    \iff a=0_{\mathbb Z}$
-    \item $|-a|_{\mathbb Z}=|a|_{\mathbb Z}$
-    \item $|a\times_{\mathbb Z}b|_{\mathbb Z}
-    =|a|_{\mathbb Z}\times_{\mathbb Z}|b|_{\mathbb Z}$
-    \item $|a+_{\mathbb Z}b|_{\mathbb Z}
-    \leq_{\mathbb Z}
-    |a|_{\mathbb Z}+_{\mathbb Z}|b|_{\mathbb Z}$
-    \item $\left||a|_{\mathbb Z}-|b|_{\mathbb Z}\right|_{\mathbb Z}
-    \leq_{\mathbb Z}|a-b|_{\mathbb Z}$
-\end{itemize}
-
-Podemos definir algo que se llama \colorbox{Green}{división euclideana} o teorema de la división, si bien no es una división como tal, nos da una idea de lo que podemos llegar a hacer con el siguiente sistema de números. 
-
-Sea un entero $a$ diferente de 1, entonces, para cualquier otro entero $b$ existen enteros únicos $q$ y $r$ tales que
-
-\begin{itemize}
-    \item $b=aq+r$
-    \item $0\leq r< a$
-\end{itemize}
-
-Siguiendo con esto de la división, usamos la notación $a|b$ para decir que $\exists q $ tal que $b=aq$ o en palabras "$a$ divide a $b$". 
-
-Con la siguientes propiedades
-
-\begin{itemize}
-    \item $a\mid a$
-    \item $a\mid 0$
-    \item $1\mid a$
-    \item $-1\mid a$
-    \item $a\mid b \land b\mid c \implies a\mid c$
-    \item $a\mid b \land a\mid c \implies a\mid(b+c)$
-    \item $a\mid b \land a\mid c \implies a\mid(b-c)$
-    \item $a\mid b \land a\mid c
-    \implies a\mid(mb+nc)$
-    \item $a\mid b \iff -a\mid b \iff a\mid -b$
-    \item $a\mid b \implies a\mid bc$
-    \item $a\mid b \land b\neq0 \implies |a|\leq |b|$
-    \item $a\mid b \land b\mid a \iff |a|=|b|$
-\end{itemize}
-
-Hasta ahora vemos que los números enteros tienen mucho más que los números naturales, con solo agregar a los negativos y al cero hemos desarrollado varias conceptos nuevos. Lo que sigue es trabajar con el máximo común divisor.
-
-\subsection{Número Racionales $\mathbb Q$}
-
-
-
-\subsection{Números Reales}
-
-
-
-\subsection{Números Complejos}
-
-Definimos a un número complejo como una pareja ordenada $(a,b)$, donde tanto como $a,b\in$ $\mathbb{R}$. A diferencia de un espacio vectorial como $\mathbb{R}^2$, escribimos a esta pareja como $a+ib$.
-
-Podemos describirlo como un conjunto
-\[
-\mathbb{C}=\{a+ib \text{ }  | \text{ } a,b\in \mathbb{R}\}
-\]
-
-Definimos dos operaciones, la suma y la multiplicación
-\[
-(a+ib)+(c+id)=(a+c)+i(b+d)
-\]
-\[
-(a+ib)\cdot(c+id)=(ac-bd)+i(ad+bc)
-\]
-
-
-Vemos que, al igual que los números reales $\mathbb{R}$, los números complejos $\mathbb{C}$ también son un espacio vectorial. Solo que le añadimos la propiedad adicional \colorbox{Green}{$i^2=-1$}.
-
-Entonces, los números complejos tienen las siguientes propiedades
-
-\begin{itemize}
-    \item \textbf{Conmutatividad}
     \[
-    a+b=b+a \text{ }\text{ y }\text{ } ab=ba \text{ }\text{ } \forall a,b\in \mathbb{C}
+    a_1+\dotso + a_k+a_{k+1}=\frac{(a_1+a_k)k}{2}+a_{k+1}
     \]
-    \item \textbf{Asociatividad}
-    \[
-    (a+b)+c=a+(b+c) \text{ }\text{ y } \text{ } (ab)c=a(bc) \text{ }\text{ } \forall a,b,c\in\mathbb{C}
-    \]
-    \item \textbf{Identidad}
-    \[
-    a+0=a \text{ } \text{ y } \text{ } a\cdot 1=a \text{ }\text{ } \forall a\in \mathbb{C}
-    \]
-    \item \textbf{Inverso aditivo}
-    \[
-    \text{Para cada} \text{ } a\in\mathbb{C} \text{ } \text{existe un único } b \in \mathbb{C} \text{ tal que } a+b=0
-    \]
-    \item \textbf{Inverso multiplicativo}
-    \[
-    \text{Para cada } a \in \mathbb{C} \text{ diferente de cero, existe un único } b\in \mathbb{C} \text{ tal que } ab=1
-    \]
-    \item \textbf{Distributividad}
-    \[
-    c(a+b)=ca +cb \text{ } \text{ } \forall a,b,c\in \mathbb{C}
-    \]
-\end{itemize}
 
-\section{Espacios Vectoriales}
+    Usamos la condición que se nos propone al principio para decir que
 
-En la física trabajamos mayormente con números reales y complejos, por eso solo nos concentraremos en esos dos conjuntos. Ahora consideramos un subconjunto $F$ de $\mathbb{C}$. Decimos que $F$ es un \colorbox{Green}{campo} si cumple con lo siguiente
+    \[
+    a_k=a_{k+1}-r \text{ } \text{ y }  \text{ } a_1=a_2-r\longrightarrow a_1=a_3-r-r\longrightarrow \dotso \longrightarrow a_1=a_{k+1}-kr
+    \]
 
-\begin{itemize}
-    \item Sean $x,y$ elementos de $F$, entonces $x+y$ y $x\cdot y$ también son elementos de $F$
-    \item Sean $x\in F$, entonces $-x$ también es un elemento de $F$, más aún, si $x\neq 0$ entonces $x^{-1}\in F$.
-    \item Tanto el $1$ como el $0$ son elementos de $F$.
-\end{itemize}
+    Sumamos 
 
-Podemos concluir que tanto $\mathbb{R}$ como $\mathbb{C}$ son campos.
-
-A los elementos de un campo se les llama escalares.
-
-Un \colorbox{Green}{espacio vectorial} $V$ sobre un campo $F$ es un conjunto de elementos que pueden ser sumados entre si y multiplicados por elementos de $F$, de tal manera que la suma y la multiplicacion por escalar caen dentro de $V$, también deben cumplir con las siguientes propiedades
-
-\begin{itemize}
-    \item \textbf{(VS 1)} (Conmutatividad de la suma) Para cualquier $u,v\in V$ tenemos que
     \[
-    u+v=v+u
-    \]
-    \item \textbf{(VS 2)} (Asociatividad de la suma) Dados cualesquiera tres elementos $u,v,w$ de $V$, estos cumplen
-    \[
-    (u+v)+w=u+(v+w)
-    \]
-    \item \textbf{(VS 3)} (Existencia del neutro aditivo) Existe un elemento de $V$, al que denotamos con $0$ tal que
-    \[
-    0+u=u+0=u
-    \]
-    para cualquier elemento $u$ de $V$.
-    \item \textbf{(VS 4)} (Existencia del inverso aditivo) Dado un elemento arbitrario $u$ de $V$, existe un elemento $-u\in V$ tal que $u+(-u)=0$
-    \item \textbf{(VS 5)} (Existencia del neutro mutiplicativo) Para todo elemento $u\in V$ y el número $1\in F$, tenemos que 
-    \[
-    1\cdot u =u
-    \]
-    \item \textbf{(VS 6)} Sean $a,b\in F$, entonces
-    \[
-    (ab)\cdot u = a \cdot (bu)
-    \]
-    \item \textbf{(VS 7)} Sea un escalar $c$, entonces
-    \[
-    c\cdot(u+v)=cu+cv
-    \]
-    \item \textbf{(VS 8)} Sean los escalares $a,b\in F$, entonces
-    \[
-    (a+b)\cdot u= au+bu
+    a_1+a_k=2a_{k+1}-(k+1)r \longrightarrow \frac{(a_1+a_k)k}{2}+a_{k+1}=\frac{[2a_{k+1}-(k+1)r]k}{2}+a_{k+1}
     \]
     
+    \[
+    =-\frac{[(k+1)r]k}{2}+(k+1)a_{k+1}
+    \]
+
+    Convenientemente hacemos
+
+    \[
+    a_1+a_{k+1}=2a_{k+1}-kr\longrightarrow\frac{(a_1+a_{k+1})(k+1)}{2}=\frac{(2a_{k+1}-kr)(k+1)}{2}=-\frac{[(k+1)r]k}{2}+(k+1)a_{k+1}
+    \]
+
+    Entonces
+
+    \[
+    a_1+\dotso +a_{k+1}=\frac{(a_1+a_{k+1})(k+1)}{2}
+    \]
+
+    Por lo tanto
+
+    \[
+a_1+\dotso +a_n=\frac{(a_1+a_n)n}{2}
+\]
     
+\end{solucion}
+
+Aunque parezcan intimidantes las demostraciones por inducción, podemos reducirlas a tres simples pasos, resolver la base de inducción; plantear el paso inductivo; y usar manipulación algebraica para terminarla. Vale la pena realizar muchos ejercicios de este estilo pues a lo largo del tiempo desarrollaremos estas abilidades de manipulación para incorporarlas en otras áreas de estudio, tanto de física como de matemáticas.
+
+Pero existe un principio adicional, el \colorbox{green!20!white}{principio de inducción fuerte}, el cual nos dice que si $K$ es un subconjunto de $\mathbb N$ tal que $1\in K$, si todos los números menores a un $n\in \mathbb N$ están dentro de $K$, entonces $K$ contiene a todos los números naturales, $n\in K$.
+
+Resolver problemas usando este segundo principio es similar a la inducción normal, tomamos nuestra base de inducción en $n=1$, seguimos con asumir la propiedad para todos los números $n-1$ y demostramos la propiedad con $n$ usando manipulación algebraica.
+
+Para finalizar con estos métodos inductivos, introducimos al \colorbox{green!20!white}{principio del buen orden}, este nos dice que cualquier subconjunto no vacío de $\mathbb N$ tiene un elemento mínimo.
+
+Este tipo de demostraciones consta en negar la proposición inicial dentro de un subconjunto $K$, usamos el principio del buen orden para decir que $m\in K$ es el mínimo y por lo tanto $P(k)$ es verdadera para todo $k<m$, pero usando manipulación algebraica vemos que $P(m)$ es válido, por lo que nuestra hipótesis es falsa y así demostramos $P(n)$ verdadera.
+
+Decimos que estos tres principios son equivalentes.
+
+\subsection{Número enteros}
+
+Ahora que sabemos que los naturales están ordenados, partimos de esa idea para decir que la \colorbox{green!20!white}{resta} entre dos números $n-m=r$, pero notamos que hay un problema con este sistema natural, pues que pasa si restamos $1-2$ o $1-1$, lo que hacemos entonces es añadirle números a nuestro conjunto, el cero y los negativos. $\mathbb Z=\{\dotso, -3,-2,-1,0,1,2,3,\dotso\}$.
+
+Podemos extender las propiedades de la suma y de la multiplicación a los número enteros.
+
+Sean $a, b, c \in \mathbb Z$.
+
+Para la suma
+\begin{itemize}
+  \item $a+b \in \mathbb Z $ \quad (cerradura de la suma)
+  \item $a+b = b+a$ \quad (conmutatividad de la suma)
+  \item $(a+b)+c = a+(b+c)$ \quad (asociatividad de la suma)
+  \item $a+0 = a$ \quad $0$ (neutro aditivo)
+  \item Para todo $a$ existe $-a$ tal que $a+(-a)=0$ \quad (inverso aditivo)
+  \item Si $a+c = b+c$ entonces $a=b$ \quad (cancelación de la suma)
 \end{itemize}
+
+Para la multiplicación
+\begin{itemize}
+  \item $a \cdot b \in \mathbb Z $ \quad (cerradura de la multiplicación)
+  \item $a \cdot b = b \cdot a$ \quad (conmutatividad de la multiplicación)
+  \item $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ \quad (asociatividad de la multiplicación)
+  \item $a \cdot 1 = a$ \quad $1$ (neutro multiplicativo)
+  \item Si $a \cdot c = b \cdot c$ y $c \neq 0$ entonces $a=b$ \quad (cancelación de la multiplicación)
+  \item $a \cdot b = 0$ implica $a=0$ o $b=0$ \quad (no existe la división entre cero)
+  \item $a \cdot (b+c) = a \cdot b + a \cdot c$ \quad (distributividad)
+\end{itemize}
+
+A este sistema de números le llamamos anillo, no nos interesa mucho profundizar en este tema pero a grandes rasgos un anillo es un conjunto con dos operaciones, un neutro aditivo y un neutro multiplicativo, el cual cumple con algunas propiedades de las que se acaban de enlistar.
 
 
 
