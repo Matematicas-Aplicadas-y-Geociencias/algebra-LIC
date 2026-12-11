@@ -402,30 +402,113 @@ Sean $a, b, c \in \mathbb Z$.
 
 Para la suma
 \begin{itemize}
-  \item $a+b \in \mathbb Z $ \quad (cerradura de la suma)
-  \item $a+b = b+a$ \quad (conmutatividad de la suma)
-  \item $(a+b)+c = a+(b+c)$ \quad (asociatividad de la suma)
-  \item $a+0 = a$ \quad $0$ (neutro aditivo)
-  \item Para todo $a$ existe $-a$ tal que $a+(-a)=0$ \quad (inverso aditivo)
-  \item Si $a+c = b+c$ entonces $a=b$ \quad (cancelación de la suma)
+  \item $a+b \in \mathbb Z $ (cerradura de la suma)
+  \item $a+b = b+a$ (conmutatividad de la suma)
+  \item $(a+b)+c = a+(b+c)$ (asociatividad de la suma)
+  \item $a+0 = a$ (neutro aditivo)
+  \item Para todo $a$ existe $-a$ tal que $a+(-a)=0$ (inverso aditivo)
+  \item Si $a+c = b+c$ entonces $a=b$ (cancelación de la suma)
 \end{itemize}
 
 Para la multiplicación
 \begin{itemize}
-  \item $a \cdot b \in \mathbb Z $ \quad (cerradura de la multiplicación)
-  \item $a \cdot b = b \cdot a$ \quad (conmutatividad de la multiplicación)
-  \item $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ \quad (asociatividad de la multiplicación)
-  \item $a \cdot 1 = a$ \quad $1$ (neutro multiplicativo)
+  \item $a \cdot b \in \mathbb Z $ (cerradura de la multiplicación)
+  \item $a \cdot b = b \cdot a$ (conmutatividad de la multiplicación)
+  \item $(a \cdot b) \cdot c = a \cdot (b \cdot c)$ (asociatividad de la multiplicación)
+  \item $a \cdot 1 = a$ (neutro multiplicativo)
   \item Si $a \cdot c = b \cdot c$ y $c \neq 0$ entonces $a=b$ \quad (cancelación de la multiplicación)
-  \item $a \cdot b = 0$ implica $a=0$ o $b=0$ \quad (no existe la división entre cero)
-  \item $a \cdot (b+c) = a \cdot b + a \cdot c$ \quad (distributividad)
+  \item $a \cdot b = 0$ implica $a=0$ o $b=0$ (no existe la división entre cero)
+  \item $a \cdot (b+c) = a \cdot b + a \cdot c$ (distributividad)
+  \item $a\cdot 0=0 $ para todo $a\in \mathbb Z$ 
+  \item $-(-a)=a$ para todo $a\in \mathbb Z$
 \end{itemize}
 
 A este sistema de números le llamamos anillo, no nos interesa mucho profundizar en este tema pero a grandes rasgos un anillo es un conjunto con dos operaciones, un neutro aditivo y un neutro multiplicativo, el cual cumple con algunas propiedades de las que se acaban de enlistar.
 
+Otro concepto importante dentro de los números enteros es el del orden, como ya sabíamos con los números naturales, estos están ordenados, y como era de esperarse, los $\mathbb Z$ también lo están. 
 
+Este orden cumple con las siguientes definiciones. Considerese que en este caso $0\in \mathbb N$.
 
-\newpage
+\begin{itemize}
+    \item Sean $a,b$ números enteros, decimos que $a$ es mayor que $b$ si $a-b$ es un número natural
+    \item Parecido a la tricotomía en los naturales, cualquier número entero $a$ puede cumplir con solo una de las siguientes afirmaciones
+    \[
+    a>0 \text{ }\text{ }\text{ }\text{ }\text{ }\text{ }a=0 \text{ }\text{ }\text{ }\text{ }\text{ }a<0
+    \]
+    \item Si $a,b,c$ son enteros, y $a>b$ entonces $a+c>b+c$
+    \item Sean $a,b,c$ enteros tal que $c>0$ y $a>b$, entonces $a\cdot c>b\cdot c$
+\end{itemize}
+
+Un dato interesante de los números enteros es que los únicos números con inverso multiplicativo son el $1$ y el $-1$, esto parece decirnos que a este sistema le hace falta algo. Pero antes de decir que es, comencemos con el concepto de \colorbox{green!20!white}{divisibilidad}.
+
+Sean dos enteros $a,b$, decimos que $b$ divide a $a$ si existe un número entero $q$ tal que $a=b\cdot q$. Notemos que esta operación sigue siendo válida dentro de los números enteros. Usamos la notación $b|a$ para decir que $b$ divide a $a$.
+
+Esta operación tiene las siguientes propiedades. Sean $a, b, c \in \mathbb Z$.
+
+\begin{itemize}
+  \item $a \mid a$ (reflexividad de la divisibilidad)
+  \item Si $a \mid b$ y $b \mid c$ entonces $a \mid c$ (transitividad de la divisibilidad)
+  \item Si $u, u'$ son unidades de $\mathbb{Z}$ (es decir, $u, u' \in \{1,-1\}$) y $a \mid b$, entonces $ua \mid u'b$
+  \item $a \mid b$ si y solo si $|a| \mid |b|$
+  \item Si $a \mid b$ y $b \mid a$ entonces $a = \pm b$, es decir, $|a| = |b|$ (simetría de la divisibilidad)
+\end{itemize}
+
+A continuación se exhiben otras propiedades de la divisibilidad que encajan con el orden y las operaciones (suma y multiplicación) en $\mathbb Z$. Sean $a, b, c, r, s \in \mathbb{Z}$.
+
+\begin{itemize}
+  \item Si $a \mid b$ y $b \neq 0$ entonces $|a| \leq |b|$ (orden)
+  \item Si $a \mid b$ y $a \mid c$ entonces $a \mid (b+c)$ (divisibilidad de la suma)
+  \item Si $a \mid b$ entonces $a \mid bc$ para todo $c \in \mathbb{Z}$ (divisibilidad del producto)
+  \item Si $c \mid a$ y $c \mid b$ entonces $c \mid (ar+bs)$ para todos $r, s \in \mathbb{Z}$
+\end{itemize}
+
+Ya llegamos a esa parte donde parece que a los enteros les hace falta algo, comencemos por pensar que no todos los números enteros cumplen con la divisibilidad, pero podemos decir que cumplen con que dejan un \colorbox{green!20!white}{residuo}.
+
+Sean $a$ y $b$ enteros y $b\neq 0$, existen dos enteros $q$ y $r$ \textbf{únicos} tales que
+
+\[
+a=bq+r, \text{  } \text{  con  } \text{  } 0\leq r<|b|
+\]
+
+Hagámos énfasis en el hecho de que $q$ y $r$ sean \textbf{únicos}, qué es lo que esto significa? Para empezar, vemos que solo hay un par $(q,r)$ para cada $a,b$, esto nos recuerda un poco a las funciones inyectivas, las cuales veremos más adelante. Este tipo de operaciones se dice que están \colorbox{green!20!white}{bien definidas}.
+
+Solo para dimensionar la gran diferencia que existe entre los números enteros y los números naturales, notamos que ahora ya podemos definir al \colorbox{green!20!white}{máximo común divisor} (mcd). Recordemos que este número es el número entero más grande que puede dividir a otros dos números enteros sin dejar residuo. Al mcd de dos números lo denotamos como $(a,b)$.
+
+\subsection{Números racionales}
+
+Una forma sencilla de construir a los números racionales es tomar la definición de divisibilidad y permitir que tenga soluciones del tipo $\frac{a}{b}=q$ donde $q$ ahora forma parte de este nuevo sistema $\mathbb Q$. 
+
+Como era de esperarse, los números racionales tienen operaciones de suma y multiplicación. Sean $\frac{a}{b}, \frac{c}{d} \in \mathbb Q$, con $b, d \neq 0$.
+
+La suma
+\[
+  \frac{a}{b} + \frac{c}{d} = \frac{ad + bc}{bd}
+\]
+
+Y la multiplicación
+\[
+  \frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}
+\]
+
+Las cuales tienen por propiedades
+
+\begin{itemize}
+    \item La suma es conmutativa.
+    \item La suma es asociativa.
+    \item $\frac{0}{1}$ es idéntico aditivo, es decir, $\frac{m}{n}+\frac{0}{1}=\frac{m}{n}$ para todo $\frac{m}{n}$
+    \item Todo racional tiene inverso aditivo y es único $-\frac{m}{n}$.
+    \item El producto es conmutativo.
+    \item El producto es asociativo.
+    \item $\frac{1}{1}$ es idéntico aditivo, es decir, $\frac{m}{n}\cdot \frac{1}{1}=\frac{m}{n}$ para todo $\frac{m}{n}$.
+    \item Todo racional diferente de $\frac{0}{1}$ tiene inverso multiplicativo y es único $\frac{n}{m}$, también denotado por $\left(\frac{m}{n}\right)^{-1}$
+    \item El producto distribuye a la suma.
+\end{itemize}
+
+Los racionales $\mathbb Q$ tienen un orden. Existen racionales positivos y negativos, dependiendo de si $m$ o $n$ estan en los enteros positivos o negativos.
+
+\subsection{Números reales}
+
+\newpage 
 
 \begin{thebibliography}{artículo}
 
